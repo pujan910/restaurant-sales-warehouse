@@ -1,5 +1,7 @@
 # Restaurant Sales Warehouse
 
+📅 **Fall 2025** (warehouse design, class project) · **December 2026** (sample data, queries and charts)
+
 A SQL Server data warehouse for a restaurant chain, with queries that answer six everyday business questions: what sells, what makes money, and where service slips.
 
 ![Monthly revenue](images/monthly_revenue.png)
