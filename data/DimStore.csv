@@ -1,0 +1,9 @@
+StoreID,StoreName,City,State,Region
+1,Loop,Chicago,IL,Midwest
+2,Wicker Park,Chicago,IL,Midwest
+3,Naperville,Naperville,IL,Midwest
+4,Downtown,Milwaukee,WI,Midwest
+5,Deep Ellum,Dallas,TX,South
+6,Plano,Plano,TX,South
+7,Capitol Hill,Seattle,WA,West
+8,Bellevue,Bellevue,WA,West

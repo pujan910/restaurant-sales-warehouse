@@ -1,0 +1,49 @@
+TimeID,Hour,Minute,PeriodOfDay
+1100,11,0,Lunch
+1115,11,15,Lunch
+1130,11,30,Lunch
+1145,11,45,Lunch
+1200,12,0,Lunch
+1215,12,15,Lunch
+1230,12,30,Lunch
+1245,12,45,Lunch
+1300,13,0,Lunch
+1315,13,15,Lunch
+1330,13,30,Lunch
+1345,13,45,Lunch
+1400,14,0,Lunch
+1415,14,15,Lunch
+1430,14,30,Lunch
+1445,14,45,Lunch
+1500,15,0,Afternoon
+1515,15,15,Afternoon
+1530,15,30,Afternoon
+1545,15,45,Afternoon
+1600,16,0,Afternoon
+1615,16,15,Afternoon
+1630,16,30,Afternoon
+1645,16,45,Afternoon
+1700,17,0,Dinner
+1715,17,15,Dinner
+1730,17,30,Dinner
+1745,17,45,Dinner
+1800,18,0,Dinner
+1815,18,15,Dinner
+1830,18,30,Dinner
+1845,18,45,Dinner
+1900,19,0,Dinner
+1915,19,15,Dinner
+1930,19,30,Dinner
+1945,19,45,Dinner
+2000,20,0,Dinner
+2015,20,15,Dinner
+2030,20,30,Dinner
+2045,20,45,Dinner
+2100,21,0,Late Night
+2115,21,15,Late Night
+2130,21,30,Late Night
+2145,21,45,Late Night
+2200,22,0,Late Night
+2215,22,15,Late Night
+2230,22,30,Late Night
+2245,22,45,Late Night

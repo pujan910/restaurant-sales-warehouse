@@ -1,0 +1,16 @@
+MenuItemID,ItemName,Category,Price,Cost,IsVegetarian
+1,Margherita Pizza,Main,14.0,4.1,1
+2,Pepperoni Pizza,Main,16.0,5.2,0
+3,Chicken Bowl,Main,13.5,4.9,0
+4,Veggie Burger,Main,12.5,4.4,1
+5,Cheeseburger,Main,13.0,4.8,0
+6,Salmon Plate,Main,21.0,10.9,0
+7,Caesar Salad,Starter,9.5,2.6,1
+8,Garlic Bread,Starter,6.0,1.1,1
+9,Wings,Starter,11.0,5.1,0
+10,Tomato Soup,Starter,7.0,1.5,1
+11,Cheesecake,Dessert,8.0,2.4,1
+12,Brownie,Dessert,6.5,1.4,1
+13,Soda,Drink,3.0,0.35,1
+14,Iced Tea,Drink,3.5,0.4,1
+15,Craft Beer,Drink,7.5,2.3,1

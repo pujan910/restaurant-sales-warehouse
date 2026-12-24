@@ -1,0 +1,16 @@
+ItemName,Category,Sold,Revenue,Profit,MarginPct,RevenueRank,ProfitRank
+Pepperoni Pizza,Main,8649,138384.00,93409.20,67.5,1,1
+Margherita Pizza,Main,7151,100114.00,70794.90,70.7,4,2
+Chicken Bowl,Main,7963,107500.50,68481.80,63.7,2,3
+Cheeseburger,Main,7905,102765.00,64821.00,63.1,3,4
+Veggie Burger,Main,3930,49125.00,31833.00,64.8,7,5
+Caesar Salad,Starter,4589,43595.50,31664.10,72.6,8,6
+Garlic Bread,Starter,6165,36990.00,30208.50,81.7,9,7
+Soda,Drink,11198,33594.00,29674.70,88.3,11,8
+Wings,Starter,4677,51447.00,27594.30,53.6,6,9
+Salmon Plate,Main,2498,52458.00,25229.80,48.1,5,10
+Craft Beer,Drink,4708,35310.00,24481.60,69.3,10,11
+Brownie,Dessert,3982,25883.00,20308.20,78.5,12,12
+Iced Tea,Drink,6372,22302.00,19753.20,88.6,14,13
+Cheesecake,Dessert,3177,25416.00,17791.20,70.0,13,14
+Tomato Soup,Starter,2355,16485.00,12952.50,78.6,15,15
